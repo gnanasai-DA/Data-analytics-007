@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+Email_Automation_Project/
+Projects/Email Automation/
+oop_day3.py
